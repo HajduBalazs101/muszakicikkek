@@ -1,7 +1,6 @@
 import React from 'react'
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import Card from '../components/Card.jsx';
-import { useEffect } from 'react';
 export default function Products() {
     const [termekek, setTermekek] = useState([]);
 
